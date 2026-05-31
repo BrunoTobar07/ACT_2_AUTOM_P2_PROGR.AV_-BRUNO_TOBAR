@@ -3,7 +3,6 @@ package com.espe.inventario.service;
 import com.espe.inventario.persistence.CategoriaHardware;
 import com.espe.inventario.persistence.EstadoHardware;
 import com.espe.inventario.persistence.HardwareEntity;
-import com.espe.inventario.persistence.HardwareRepository;
 import org.springframework.stereotype.Service;
 
 import java.math.BigDecimal;
@@ -14,12 +13,6 @@ import java.util.stream.Collectors;
 
 @Service
 public class HardwareService {
-
-    private final HardwareRepository hardwareRepository;
-
-    public HardwareService(HardwareRepository hardwareRepository) {
-        this.hardwareRepository = hardwareRepository;
-    }
 
     public List<HardwareEntity> generarDatosPrueba() {
         List<HardwareEntity> equipos = new ArrayList<>();
