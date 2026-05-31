@@ -116,16 +116,27 @@ Se utilizó la API Streams de Java:
 
 ---
 
-# Comparación de Enfoques
+## Comparación de Enfoques
 
 | Aspecto | Imperativo | Funcional |
 |----------|------------|------------|
-| Cantidad de código | Alta | Baja |
-| Legibilidad | Media | Alta |
+| Paradigma | Basado en instrucciones paso a paso | Basado en operaciones sobre colecciones de datos |
+| Estructuras principales | for, if, HashMap, acumuladores | Stream, filter, collect, groupingBy, reduce, max |
+| Cantidad de código | Mayor | Menor |
+| Legibilidad | Buena en problemas simples | Alta en procesamiento de colecciones |
+| Mantenimiento | Requiere más modificaciones al crecer el código | Más fácil de extender y mantener |
 | Escalabilidad | Media | Alta |
-| Mantenimiento | Medio | Alto |
-| Uso de Streams | No | Sí |
-| Uso de Bucles | Sí | No |
+| Reutilización | Menor | Mayor |
+| Procesamiento de datos | Manual mediante ciclos | Declarativo mediante Streams |
+| Agrupación por categoría | Implementada con HashMap | Implementada con Collectors.groupingBy() |
+| Cálculo de totales | Acumuladores manuales | reduce() |
+| Cálculo de promedios | Operaciones manuales | Operaciones sobre Streams |
+| Obtención del equipo más caro | Comparación explícita con if | max() + Comparator |
+| Uso de Optional | No aplica | Sí, mediante orElse() |
+| Complejidad de desarrollo | Baja | Media |
+| Curva de aprendizaje | Más sencilla | Requiere conocer programación funcional |
+| Rendimiento obtenido | Muy similar al funcional | Muy similar al imperativo |
+| Adecuado para proyectos modernos | Sí | Altamente recomendado |
 
 ---
 
